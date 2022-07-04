@@ -1,0 +1,5 @@
+La aplicación visual se desarrolló mediante el uso de Python y Streamlit. La comunicación con el servidor es posible mediante el uso del lenguaje Protocol Buffers y el protocolo GRPC, que permite generar el código necesario para la interacción entre los mismos. La aplicación cuenta con una página inicial para que los usuarios se registren y puedan loguearse en sus cuentas. Una vez se ha realizado este proceso pueden acceder a la información de sus grupos así como crear nuevos y gestionar los que ya tienen en caso de tener un rol adecuado. 
+
+La aplicación tambien muestra un calendario con los eventos del usuario, ya sean creador por él o por los grupos a los que pertenece, además de permitir la creación de nuevos grupos y notifica cuando uno de estos interfiere con otros eventos ya existentes, además de permitir la resolución de conflictos entre eventos. 
+
+Para la comunicación con los servidores la aplicación realiza un broadcast en la red para obtener una lista de IPs de los servidores que están conectados y después decide con cual comunicarse, además permite el uso de algunas funcionalidades aún cuando el cliente se encuentra desconectado.
