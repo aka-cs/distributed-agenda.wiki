@@ -13,3 +13,5 @@ Los cambios y adiciones, respecto a la implementación clásica, pueden resumirs
 - Dado que es poco posible, pero posible, que ante algunos casos esquinados algunas llaves terminen localizándose en nodos incorrectos, o replicándose de más, el sistema posee una rutina FixStorage encargada de arreglar periódicamente las inconsistencias puntuales que pudieran haber en la base de datos.
 
 - Posee dos formas de guardar los archivos: en memoria volátil (RAM) y persistente (Disco). Esta opción es configurable, y depende de la estructura Storage con la que se instancien los nodos.
+
+- Posee una funcionalidad que permite bloquear un recurso particular del DHT por un nodo, impidiendo que otro nodo pueda acceder, borrar o modificar dicho recurso, hasta que el nodo que lo bloqueó lo libere. Esta funcionalidad es para facilitar funcionalidades más complejas de capas superiores de la aplicación.
