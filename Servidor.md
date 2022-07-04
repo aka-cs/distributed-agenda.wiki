@@ -9,3 +9,5 @@ La aplicación cuenta con los siguientes servicios:
 - `UserServer` - permite obtener la información básica correspondiente a un usuario y permite a un usuario modificar su información personal
 
 En adición los servicios hacen uso de interceptores, los cuales se ocupan de interceptar los llamados a cada RPC para añadir una capa de logging y de seguridad en caso de ser necesario, mediante la revisión del JWT.
+
+Para el manejo de los datos y la persistencia de los mismos, los servidores se comunican con una tabla de hash distribuida que se encarga de almacenar la información en el lugar correspondiente así como de extraerla y asegurar su debida replicación.

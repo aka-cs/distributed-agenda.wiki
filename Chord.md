@@ -1,5 +1,3 @@
-# Chord
-
 La base de datos de la aplicación está construida sobre un DHT basado en chord, con algunos cambios para asegurar la estabilidad del anillo, y adaptado para la gestión de archivos, consistencia y replicación de los datos. 
 
 Los cambios y adiciones, respecto a la implementación clásica, pueden resumirse en lo siguiente:
