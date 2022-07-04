@@ -11,3 +11,5 @@ Los cambios y adiciones, respecto a la implementación clásica, pueden resumirs
 - Para asegurar la persistencia de los datos ante fallas, se realiza una replicación doble de los datos, de modo que estos siempre están en el nodo correspondiente y su sucesor. Así, en caso de fallas, el sucesor del nodo que falla es el encargado de absorber sus llaves, y replicarlas nuevamente para evitar la pérdida.
 
 - Dado que es poco posible, pero posible, que ante algunos casos esquinados algunas llaves terminen localizándose en nodos incorrectos, o replicándose de más, el sistema posee una rutina FixStorage encargada de arreglar periódicamente las inconsistencias puntuales que pudieran haber en la base de datos.
+
+- Posee dos formas de guardar los archivos: en memoria volátil (RAM) y persistente (Disco). Esta opción es configurable, y depende de la estructura Storage con la que se instancien los nodos.
